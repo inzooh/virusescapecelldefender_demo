@@ -1,0 +1,75 @@
+[gd_scene load_steps=4 format=3 uid="uid://bh7w1ntsv1g8d"]
+
+[ext_resource type="Script" uid="uid://cbamr8wms643r" path="res://scripts/main_menu.gd" id="1"]
+[ext_resource type="Shader" uid="uid://c37x4ae361o8i" path="res://sound/StartBG.gdshader" id="2_0ykhv"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yqorp"]
+shader = ExtResource("2_0ykhv")
+shader_parameter/time_scale = 0.25
+shader_parameter/density = 5.0
+shader_parameter/pulse_strength = 0.15
+shader_parameter/bg_color = Color(0.03, 0.06, 0.07, 1)
+shader_parameter/cell_color = Color(0.2, 0.7, 0.6, 1)
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Bg" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_yqorp")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0431373, 0.0431373, 0.0705882, 1)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Center"]
+layout_mode = 2
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/VBox"]
+layout_mode = 2
+text = "Virus Escape: Cell Defender"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Center/VBox"]
+layout_mode = 2
+text = "3D Action / Defense / Arcade"
+horizontal_alignment = 1
+
+[node name="Sep" type="HSeparator" parent="Center/VBox"]
+layout_mode = 2
+
+[node name="StartButton" type="Button" parent="Center/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Start"
+
+[node name="QuitButton" type="Button" parent="Center/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Quit"
+
+[node name="Controls" type="Label" parent="Center/VBox"]
+layout_mode = 2
+text = "Controls:
+WASD = Move
+Mouse = Look
+Left Click = Shoot
+ESC = Pause"
+horizontal_alignment = 1

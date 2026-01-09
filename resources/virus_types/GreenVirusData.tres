@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="VirusType" load_steps=2 format=3 uid="uid://cn1v3bmy4hpep"]
+
+[ext_resource type="Script" uid="uid://2mbmt5ad8q6p" path="res://scripts/virus_type.gd" id="1_50l11"]
+
+[resource]
+script = ExtResource("1_50l11")
+virus_name = "Normal"
+points = 10
+health = 20.0
+move_speed = 3.5
+attack_damage = 10
+color_tint = Color(1, 1, 1, 1)
+is_exploder = false
+explode_radius = 3.0
+explode_damage = 30
+metadata/_custom_type_script = "uid://2mbmt5ad8q6p"

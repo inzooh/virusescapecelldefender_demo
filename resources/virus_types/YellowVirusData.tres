@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="VirusType" load_steps=2 format=3 uid="uid://4pms3s0w2w4c"]
+
+[ext_resource type="Script" uid="uid://2mbmt5ad8q6p" path="res://scripts/virus_type.gd" id="1_qsf4o"]
+
+[resource]
+script = ExtResource("1_qsf4o")
+virus_name = "Runner"
+points = 25
+health = 15.0
+move_speed = 8.0
+attack_damage = 5
+color_tint = Color(1, 1, 1, 1)
+is_exploder = false
+explode_radius = 3.0
+explode_damage = 30
+metadata/_custom_type_script = "uid://2mbmt5ad8q6p"

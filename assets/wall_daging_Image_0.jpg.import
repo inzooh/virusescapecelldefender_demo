@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://dcq6xp52vagq5"
+path.s3tc="res://.godot/imported/wall_daging_Image_0.jpg-f00d31c511b8211eef5e61065e0102d3.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "6d033358921bc8b9c0d8ec06c5500afc"
+}
+
+[deps]
+
+source_file="res://assets/wall_daging_Image_0.jpg"
+dest_files=["res://.godot/imported/wall_daging_Image_0.jpg-f00d31c511b8211eef5e61065e0102d3.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0
